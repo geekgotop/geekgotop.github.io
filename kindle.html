@@ -177,7 +177,7 @@ html, body {
         <header class="hero">
             <h1 class="hero-title">Kindle Dash</h1>
             <p class="hero-subtitle">离线优先的个人学习主页</p>
-            <p class="hero-meta">构建时间：2026-11-30 03:05:52</p>
+            <p class="hero-meta">构建时间：2026-12-01 10:20:45</p>
             <ul class="index-list">
                 <li><a href="#zone-quick">Quick · 快速输入</a></li>
                 <li><a href="#zone-study">Study · 英语学习</a></li>
@@ -191,24 +191,24 @@ html, body {
             <p class="zone-subtitle">2-5 分钟快速输入</p>
             
             <div class="theme-card">
-                <p class="theme-name">今日主题：AI工程日</p>
-                <p class="theme-focus">优先看 Deep 区：论文要点 + 热门项目实现。</p>
-                <p class="theme-trigger">触发句：博观而约取，厚积而薄发。...</p>
+                <p class="theme-name">今日主题：英语强化日</p>
+                <p class="theme-focus">优先看 Study 区：词汇、例句和复述练习。</p>
+                <p class="theme-trigger">触发句：不积跬步，无以至千里；不积小流，无以成江海。...</p>
             </div>
             
             <div class="quick-cards">
                 <article class="quick-card">
                     <h3 class="quick-title">今日一句</h3>
                     
-                        <p class="quick-main">博观而约取，厚积而薄发。</p>
-                        <p class="quick-meta">— 苏轼</p>
+                        <p class="quick-main">不积跬步，无以至千里；不积小流，无以成江海。</p>
+                        <p class="quick-meta">— 荀子</p>
                     
                 </article>
                 <article class="quick-card">
                     <h3 class="quick-title">今日热仓</h3>
                     
                         <p class="quick-main">Red2076-arch/waifu2x-image-upscaler-windows</p>
-                        <p class="quick-meta">★ 1202</p>
+                        <p class="quick-meta">★ 1686</p>
                         <p class="quick-note">中高热度项目，适合挑选性深入。 语言: C++</p>
                     
                 </article>
@@ -217,11 +217,11 @@ html, body {
                     
                     <ol class="quick-plan-list">
                         
-                        <li>词汇: 朗读并复述 deprecated，再口述其含义一次。</li>
+                        <li>词汇: 朗读并复述 asynchronous，再口述其含义一次。</li>
                         
                         <li>趋势: 浏览 Red2076-arch/waifu2x-image-upscaler-windows，记录 1 个可借鉴实现点。</li>
                         
-                        <li>深读: 阅读论文《Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)》摘要并写 2 句总结。</li>
+                        <li>深读: 阅读论文《SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection》摘要并写 2 句总结。</li>
                         
                     </ol>
                     
@@ -234,11 +234,11 @@ html, body {
             <p class="zone-subtitle">英语词汇和语感训练</p>
             <div class="study-preview">
                 
-                    <p class="study-word">deprecated <span>/ˈdeprəkeɪtɪd/</span></p>
-                    <p class="study-meaning">adj. 已弃用的；不推荐的</p>
+                    <p class="study-word">asynchronous <span>/eɪˈsɪŋkrənəs/</span></p>
+                    <p class="study-meaning">adj. 异步的</p>
                     
-                    <p class="study-sentence">This method is deprecated and will be removed in the next version.</p>
-                    <p class="study-sentence-zh">此方法已弃用，将在下一版本中移除。</p>
+                    <p class="study-sentence">Asynchronous programming allows the program to continue executing while waiting for I/O.</p>
+                    <p class="study-sentence-zh">异步编程允许程序在等待 I/O 时继续执行。</p>
                     
                     
                     <p class="study-tip">学习建议：先读例句再回看释义，强化语境记忆。</p>
@@ -270,12 +270,12 @@ html, body {
             <p class="zone-subtitle">AI/ML 深度学习输入</p>
             <div class="deep-preview">
                 
-                    <p class="deep-title">Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)</p>
-                    <p class="deep-abstract">Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning predicts that individuals rely on others more when asocial learning is costly and when others&#39; information is more relevant to their own problem. We tested these predictions in a sandbox with private workspaces but a shared message board. Five instances of one model each fit hidden mathematical functions using a limited number of queried test points. As a measure of ease of asocial learning, we varied the number of queries. As a measure of relevance of social information, we varied the number of functions other agents shared. Frontier agents communicated the most without being told and even communicated when there was no message board, only a note left in a shared folder by a fictitious agent. Argon 4 emerged as the most effective communicator. Consistent with human models, the social learning models posted more as overlap increased and least when they had the largest query budget. We demonstrate voluntary agent communication consistent with theories of human social learning.</p>
+                    <p class="deep-title">SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection</p>
+                    <p class="deep-abstract">Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.</p>
                     
-                    <p class="deep-takeaway">要点：Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do...</p>
+                    <p class="deep-takeaway">要点：Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-...</p>
                     
-                    <p class="deep-meta">预计阅读 1 分钟</p>
+                    <p class="deep-meta">预计阅读 2 分钟</p>
                 
             </div>
             
@@ -284,17 +284,12 @@ html, body {
                 <ul>
                     
                     <li>
-                        <strong>Red2076-arch/waifu2x-image-upscaler-windows</strong> (★ 1202)
+                        <strong>Red2076-arch/waifu2x-image-upscaler-windows</strong> (★ 1686)
                         <p>Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.</p>
                     </li>
                     
                     <li>
-                        <strong>mvplab-ai/agentdream</strong> (★ 25)
-                        <p>Open-source &#39;dreaming&#39; for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>zhou2040321-prog/free-ai-api</strong> (★ 18)
+                        <strong>zhou2040321-prog/free-ai-api</strong> (★ 25)
                         <p>Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口</p>
                     </li>
                     
@@ -306,6 +301,11 @@ html, body {
                     <li>
                         <strong>4ditya-sharma/job-radar</strong> (★ 11)
                         <p>Internships &amp; fresher tech roles in India + remote, updated every morning</p>
+                    </li>
+                    
+                    <li>
+                        <strong>Albatany/ship-skill</strong> (★ 6)
+                        <p>Ship your agent skill to GitHub in one command: checked against the spec, flagged for the agents that will ignore parts of it, with the README, install steps and zip done for you.</p>
                     </li>
                     
                 </ul>
