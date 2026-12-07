@@ -177,7 +177,7 @@ html, body {
         <header class="hero">
             <h1 class="hero-title">Kindle Dash</h1>
             <p class="hero-subtitle">离线优先的个人学习主页</p>
-            <p class="hero-meta">构建时间：2026-12-06 02:55:59</p>
+            <p class="hero-meta">构建时间：2026-12-07 02:58:33</p>
             <ul class="index-list">
                 <li><a href="#zone-quick">Quick · 快速输入</a></li>
                 <li><a href="#zone-study">Study · 英语学习</a></li>
@@ -191,25 +191,25 @@ html, body {
             <p class="zone-subtitle">2-5 分钟快速输入</p>
             
             <div class="theme-card">
-                <p class="theme-name">今日主题：复盘整理日</p>
-                <p class="theme-focus">优先看 Archive 区：回顾本周输入并做摘要。</p>
-                <p class="theme-trigger">触发句：不积跬步，无以至千里；不积小流，无以成江海。...</p>
+                <p class="theme-name">今日主题：AI工程日</p>
+                <p class="theme-focus">优先看 Deep 区：论文要点 + 热门项目实现。</p>
+                <p class="theme-trigger">触发句：博观而约取，厚积而薄发。...</p>
             </div>
             
             <div class="quick-cards">
                 <article class="quick-card">
                     <h3 class="quick-title">今日一句</h3>
                     
-                        <p class="quick-main">不积跬步，无以至千里；不积小流，无以成江海。</p>
-                        <p class="quick-meta">— 荀子</p>
+                        <p class="quick-main">博观而约取，厚积而薄发。</p>
+                        <p class="quick-meta">— 苏轼</p>
                     
                 </article>
                 <article class="quick-card">
                     <h3 class="quick-title">今日热仓</h3>
                     
-                        <p class="quick-main">rinbayconra1977/mit-institute-free-ai-api</p>
-                        <p class="quick-meta">★ 1079</p>
-                        <p class="quick-note">中高热度项目，适合挑选性深入。 语言: None</p>
+                        <p class="quick-main">TileAreaNurture/Flux-Local-Ai</p>
+                        <p class="quick-meta">★ 112</p>
+                        <p class="quick-note">新兴项目，适合早期观察。 语言: None</p>
                     
                 </article>
                 <article class="quick-card">
@@ -217,11 +217,11 @@ html, body {
                     
                     <ol class="quick-plan-list">
                         
-                        <li>词汇: 朗读并复述 polymorphism，再口述其含义一次。</li>
+                        <li>词汇: 朗读并复述 inheritance，再口述其含义一次。</li>
                         
-                        <li>趋势: 浏览 rinbayconra1977/mit-institute-free-ai-api，记录 1 个可借鉴实现点。</li>
+                        <li>趋势: 浏览 TileAreaNurture/Flux-Local-Ai，记录 1 个可借鉴实现点。</li>
                         
-                        <li>深读: 阅读论文《Agentic Geometric Perception》摘要并写 2 句总结。</li>
+                        <li>深读: 阅读论文《RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement》摘要并写 2 句总结。</li>
                         
                     </ol>
                     
@@ -234,11 +234,11 @@ html, body {
             <p class="zone-subtitle">英语词汇和语感训练</p>
             <div class="study-preview">
                 
-                    <p class="study-word">polymorphism <span>/ˌpɒliˈmɔːfɪzəm/</span></p>
-                    <p class="study-meaning">n. 多态性</p>
+                    <p class="study-word">inheritance <span>/ɪnˈherɪtəns/</span></p>
+                    <p class="study-meaning">n. 继承；遗传</p>
                     
-                    <p class="study-sentence">Polymorphism allows objects of different classes to be treated as objects of a common superclass.</p>
-                    <p class="study-sentence-zh">多态性允许不同类的对象被当作共同父类的对象来处理。</p>
+                    <p class="study-sentence">Inheritance enables new classes to receive the properties of existing classes.</p>
+                    <p class="study-sentence-zh">继承使新类能够接收现有类的属性。</p>
                     
                     
                     <p class="study-tip">学习建议：先读例句再回看释义，强化语境记忆。</p>
@@ -270,10 +270,10 @@ html, body {
             <p class="zone-subtitle">AI/ML 深度学习输入</p>
             <div class="deep-preview">
                 
-                    <p class="deep-title">Agentic Geometric Perception</p>
-                    <p class="deep-abstract">AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.</p>
+                    <p class="deep-title">RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement</p>
+                    <p class="deep-abstract">Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that mention outdated facts. Under such conditions, an edited model may revert to the original answer despite producing the target answer on the clean prompt, a phenomenon known as contextual knowledge rollback. Existing work has identified rollback-related components or regularized contextual representations globally, but the computational pathway through which original knowledge is reactivated remains unclear. In this work, we investigate contextual knowledge rollback through the lens of factual recall. Stage-specific interventions provide evidence consistent with a three-stage account: old-fact-related prefixes are associated with changes in early-layer subject multilayer perceptron (MLP) key representations, interventions on middle-layer attention affect propagation toward the prediction position, and late-layer attention contributes to the extraction of the original answer. Based on these findings, we propose Rollback-Suppressing Refinement (RSR-Edit), a stage-specific post-edit framework for locate-then-edit methods. RSR-Edit assigns targeted objectives to the three stages and coordinates their optimization while restricting parameter updates to the editable scope of the base editor. Experiments across five editing methods, three model backbones, two datasets, and three prefixes show that RSR-Edit generally suppresses rollback. Together, the intervention findings support a possible three-stage account of rollback, while the evaluation results show the effectiveness of stage-specific refinement across white-box locate-then-edit methods.</p>
                     
-                    <p class="deep-takeaway">要点：AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than...</p>
+                    <p class="deep-takeaway">要点：Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that menti...</p>
                     
                     <p class="deep-meta">预计阅读 2 分钟</p>
                 
@@ -284,28 +284,28 @@ html, body {
                 <ul>
                     
                     <li>
-                        <strong>rinbayconra1977/mit-institute-free-ai-api</strong> (★ 1079)
-                        <p>Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.</p>
+                        <strong>TileAreaNurture/Flux-Local-Ai</strong> (★ 112)
+                        <p>Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.</p>
                     </li>
                     
                     <li>
-                        <strong>alexeykrol/AI_report</strong> (★ 19)
+                        <strong>TopDeliverer/Flux-Local-Ai-Windows</strong> (★ 112)
+                        <p>Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeys, an optional on-screen panel, and local profiles.</p>
+                    </li>
+                    
+                    <li>
+                        <strong>Toothulcompact/Flux-Local-Ai-Portable</strong> (★ 112)
+                        <p>Flux Local Ai provides a portable Windows x64 distribution with an optional overlay, configurable keys, and local settings management.</p>
+                    </li>
+                    
+                    <li>
+                        <strong>alexeykrol/AI_report</strong> (★ 21)
                         <p>Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russian, PDF, charts. Quarterly. Free to use with credit (CC BY 4.0).</p>
                     </li>
                     
                     <li>
                         <strong>biforax/proxicord</strong> (★ 16)
                         <p>The CPU-First Vector Search Engine - Fast, accurate semantic retrieval in a compact memory footprint on standard hardware. Zero GPU required. Built for production.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>lucianodiisouza/harnaissance</strong> (★ 16)
-                        <p>harnaissance is a self-hosted, open source orchestrator for coding agents</p>
-                    </li>
-                    
-                    <li>
-                        <strong>lucidrains/PENNe-pytorch</strong> (★ 12)
-                        <p>Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</p>
                     </li>
                     
                 </ul>
