@@ -177,7 +177,7 @@ html, body {
         <header class="hero">
             <h1 class="hero-title">Kindle Dash</h1>
             <p class="hero-subtitle">离线优先的个人学习主页</p>
-            <p class="hero-meta">构建时间：2026-12-14 09:48:36</p>
+            <p class="hero-meta">构建时间：2026-12-15 15:53:53</p>
             <ul class="index-list">
                 <li><a href="#zone-quick">Quick · 快速输入</a></li>
                 <li><a href="#zone-study">Study · 英语学习</a></li>
@@ -191,24 +191,24 @@ html, body {
             <p class="zone-subtitle">2-5 分钟快速输入</p>
             
             <div class="theme-card">
-                <p class="theme-name">今日主题：AI工程日</p>
-                <p class="theme-focus">优先看 Deep 区：论文要点 + 热门项目实现。</p>
-                <p class="theme-trigger">触发句：The best time to plant a tree was 20...</p>
+                <p class="theme-name">今日主题：英语强化日</p>
+                <p class="theme-focus">优先看 Study 区：词汇、例句和复述练习。</p>
+                <p class="theme-trigger">触发句：不积跬步，无以至千里；不积小流，无以成江海。...</p>
             </div>
             
             <div class="quick-cards">
                 <article class="quick-card">
                     <h3 class="quick-title">今日一句</h3>
                     
-                        <p class="quick-main">The best time to plant a tree was 20 years ago. The second best time is now.</p>
-                        <p class="quick-meta">— Chinese Proverb</p>
+                        <p class="quick-main">不积跬步，无以至千里；不积小流，无以成江海。</p>
+                        <p class="quick-meta">— 荀子</p>
                     
                 </article>
                 <article class="quick-card">
                     <h3 class="quick-title">今日热仓</h3>
                     
                         <p class="quick-main">MANMAY01-bug/local-llm-chat-ui</p>
-                        <p class="quick-meta">★ 224</p>
+                        <p class="quick-meta">★ 225</p>
                         <p class="quick-note">新兴项目，适合早期观察。 语言: CMake</p>
                     
                 </article>
@@ -217,11 +217,11 @@ html, body {
                     
                     <ol class="quick-plan-list">
                         
-                        <li>词汇: 朗读并复述 encapsulation，再口述其含义一次。</li>
+                        <li>词汇: 朗读并复述 polymorphism，再口述其含义一次。</li>
                         
                         <li>趋势: 浏览 MANMAY01-bug/local-llm-chat-ui，记录 1 个可借鉴实现点。</li>
                         
-                        <li>深读: 阅读论文《SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images》摘要并写 2 句总结。</li>
+                        <li>深读: 阅读论文《AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots》摘要并写 2 句总结。</li>
                         
                     </ol>
                     
@@ -234,11 +234,11 @@ html, body {
             <p class="zone-subtitle">英语词汇和语感训练</p>
             <div class="study-preview">
                 
-                    <p class="study-word">encapsulation <span>/ɪnˌkæpsjuˈleɪʃn/</span></p>
-                    <p class="study-meaning">n. 封装；包装</p>
+                    <p class="study-word">polymorphism <span>/ˌpɒliˈmɔːfɪzəm/</span></p>
+                    <p class="study-meaning">n. 多态性</p>
                     
-                    <p class="study-sentence">Encapsulation hides the internal state of an object from the outside.</p>
-                    <p class="study-sentence-zh">封装将对象的内部状态对外部隐藏。</p>
+                    <p class="study-sentence">Polymorphism allows objects of different classes to be treated as objects of a common superclass.</p>
+                    <p class="study-sentence-zh">多态性允许不同类的对象被当作共同父类的对象来处理。</p>
                     
                     
                     <p class="study-tip">学习建议：先读例句再回看释义，强化语境记忆。</p>
@@ -270,12 +270,12 @@ html, body {
             <p class="zone-subtitle">AI/ML 深度学习输入</p>
             <div class="deep-preview">
                 
-                    <p class="deep-title">SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images</p>
-                    <p class="deep-abstract">Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.</p>
+                    <p class="deep-title">AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</p>
+                    <p class="deep-abstract">Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.</p>
                     
-                    <p class="deep-takeaway">要点：Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual ar...</p>
+                    <p class="deep-takeaway">要点：Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives,...</p>
                     
-                    <p class="deep-meta">预计阅读 2 分钟</p>
+                    <p class="deep-meta">预计阅读 1 分钟</p>
                 
             </div>
             
@@ -284,28 +284,28 @@ html, body {
                 <ul>
                     
                     <li>
-                        <strong>MANMAY01-bug/local-llm-chat-ui</strong> (★ 224)
+                        <strong>MANMAY01-bug/local-llm-chat-ui</strong> (★ 225)
                         <p>Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.</p>
                     </li>
                     
                     <li>
-                        <strong>QuarkLocksmithDetect/AI-Engineering-Lab</strong> (★ 121)
-                        <p>AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.</p>
+                        <strong>agent0ai/a0lite</strong> (★ 198)
+                        <p>Agent Zero Lite - the most efficient AI agent.</p>
                     </li>
                     
                     <li>
-                        <strong>PatrolNinjaVelocity/AI-SDK-App-Toolkit</strong> (★ 116)
-                        <p>AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.</p>
+                        <strong>dmoliveira/scikit-learn-in-rust</strong> (★ 97)
+                        <p>Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.</p>
                     </li>
                     
                     <li>
-                        <strong>raingracklegive/AI-Engineering-Workshop</strong> (★ 116)
-                        <p>AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.</p>
+                        <strong>pretty021/FaceLookup.online</strong> (★ 33)
+                        <p>FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.</p>
                     </li>
                     
                     <li>
-                        <strong>NavyAccountant/AI-SDK-TypeScript-Toolkit</strong> (★ 116)
-                        <p>AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.</p>
+                        <strong>veristack-id/.github</strong> (★ 12)
+                        <p>Organization profile and community files for Veristack. AI Face and ID Document Check &amp; Synthetic ID Document Generation APIs</p>
                     </li>
                     
                 </ul>
