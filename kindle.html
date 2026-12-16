@@ -177,7 +177,7 @@ html, body {
         <header class="hero">
             <h1 class="hero-title">Kindle Dash</h1>
             <p class="hero-subtitle">离线优先的个人学习主页</p>
-            <p class="hero-meta">构建时间：2026-12-15 15:53:53</p>
+            <p class="hero-meta">构建时间：2026-12-16 09:41:01</p>
             <ul class="index-list">
                 <li><a href="#zone-quick">Quick · 快速输入</a></li>
                 <li><a href="#zone-study">Study · 英语学习</a></li>
@@ -191,25 +191,23 @@ html, body {
             <p class="zone-subtitle">2-5 分钟快速输入</p>
             
             <div class="theme-card">
-                <p class="theme-name">今日主题：英语强化日</p>
-                <p class="theme-focus">优先看 Study 区：词汇、例句和复述练习。</p>
-                <p class="theme-trigger">触发句：不积跬步，无以至千里；不积小流，无以成江海。...</p>
+                <p class="theme-name">今日主题：AI工程日</p>
+                <p class="theme-focus">优先看 Deep 区：论文要点 + 热门项目实现。</p>
+                <p class="theme-trigger">触发句：博观而约取，厚积而薄发。...</p>
             </div>
             
             <div class="quick-cards">
                 <article class="quick-card">
                     <h3 class="quick-title">今日一句</h3>
                     
-                        <p class="quick-main">不积跬步，无以至千里；不积小流，无以成江海。</p>
-                        <p class="quick-meta">— 荀子</p>
+                        <p class="quick-main">博观而约取，厚积而薄发。</p>
+                        <p class="quick-meta">— 苏轼</p>
                     
                 </article>
                 <article class="quick-card">
                     <h3 class="quick-title">今日热仓</h3>
                     
-                        <p class="quick-main">MANMAY01-bug/local-llm-chat-ui</p>
-                        <p class="quick-meta">★ 225</p>
-                        <p class="quick-note">新兴项目，适合早期观察。 语言: CMake</p>
+                        <p class="quick-empty">暂无仓库数据</p>
                     
                 </article>
                 <article class="quick-card">
@@ -217,11 +215,9 @@ html, body {
                     
                     <ol class="quick-plan-list">
                         
-                        <li>词汇: 朗读并复述 polymorphism，再口述其含义一次。</li>
+                        <li>词汇: 朗读并复述 inheritance，再口述其含义一次。</li>
                         
-                        <li>趋势: 浏览 MANMAY01-bug/local-llm-chat-ui，记录 1 个可借鉴实现点。</li>
-                        
-                        <li>深读: 阅读论文《AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots》摘要并写 2 句总结。</li>
+                        <li>深读: 阅读论文《ReSight: Agentic Tracking for Referring Video Object Segmentation》摘要并写 2 句总结。</li>
                         
                     </ol>
                     
@@ -234,11 +230,11 @@ html, body {
             <p class="zone-subtitle">英语词汇和语感训练</p>
             <div class="study-preview">
                 
-                    <p class="study-word">polymorphism <span>/ˌpɒliˈmɔːfɪzəm/</span></p>
-                    <p class="study-meaning">n. 多态性</p>
+                    <p class="study-word">inheritance <span>/ɪnˈherɪtəns/</span></p>
+                    <p class="study-meaning">n. 继承；遗传</p>
                     
-                    <p class="study-sentence">Polymorphism allows objects of different classes to be treated as objects of a common superclass.</p>
-                    <p class="study-sentence-zh">多态性允许不同类的对象被当作共同父类的对象来处理。</p>
+                    <p class="study-sentence">Inheritance enables new classes to receive the properties of existing classes.</p>
+                    <p class="study-sentence-zh">继承使新类能够接收现有类的属性。</p>
                     
                     
                     <p class="study-tip">学习建议：先读例句再回看释义，强化语境记忆。</p>
@@ -270,45 +266,13 @@ html, body {
             <p class="zone-subtitle">AI/ML 深度学习输入</p>
             <div class="deep-preview">
                 
-                    <p class="deep-title">AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</p>
-                    <p class="deep-abstract">Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.</p>
+                    <p class="deep-title">ReSight: Agentic Tracking for Referring Video Object Segmentation</p>
+                    <p class="deep-abstract">Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target&#39;s identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&amp;F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&amp;F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.</p>
                     
-                    <p class="deep-takeaway">要点：Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives,...</p>
+                    <p class="deep-takeaway">要点：Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target&#39;s ident...</p>
                     
-                    <p class="deep-meta">预计阅读 1 分钟</p>
+                    <p class="deep-meta">预计阅读 2 分钟</p>
                 
-            </div>
-            
-            <div class="deep-list">
-                <h3 class="block-title">热门项目速览</h3>
-                <ul>
-                    
-                    <li>
-                        <strong>MANMAY01-bug/local-llm-chat-ui</strong> (★ 225)
-                        <p>Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>agent0ai/a0lite</strong> (★ 198)
-                        <p>Agent Zero Lite - the most efficient AI agent.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>dmoliveira/scikit-learn-in-rust</strong> (★ 97)
-                        <p>Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>pretty021/FaceLookup.online</strong> (★ 33)
-                        <p>FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>veristack-id/.github</strong> (★ 12)
-                        <p>Organization profile and community files for Veristack. AI Face and ID Document Check &amp; Synthetic ID Document Generation APIs</p>
-                    </li>
-                    
-                </ul>
             </div>
             
         </section>
@@ -319,7 +283,7 @@ html, body {
             <p class="archive-tip">本次构建已生成完整内容，可在断网状态下按模块顺序复习。</p>
             <ul class="archive-stats">
                 <li>论文：3</li>
-                <li>仓库：10</li>
+                <li>仓库：0</li>
                 <li>思维模型：3</li>
                 <li>语录：5</li>
                 <li>歌词：1</li>
