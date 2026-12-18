@@ -177,7 +177,7 @@ html, body {
         <header class="hero">
             <h1 class="hero-title">Kindle Dash</h1>
             <p class="hero-subtitle">离线优先的个人学习主页</p>
-            <p class="hero-meta">构建时间：2026-12-17 02:00:50</p>
+            <p class="hero-meta">构建时间：2026-12-18 01:11:07</p>
             <ul class="index-list">
                 <li><a href="#zone-quick">Quick · 快速输入</a></li>
                 <li><a href="#zone-study">Study · 英语学习</a></li>
@@ -191,25 +191,25 @@ html, body {
             <p class="zone-subtitle">2-5 分钟快速输入</p>
             
             <div class="theme-card">
-                <p class="theme-name">今日主题：英语强化日</p>
-                <p class="theme-focus">优先看 Study 区：词汇、例句和复述练习。</p>
-                <p class="theme-trigger">触发句：The only way to do great work is to ...</p>
+                <p class="theme-name">今日主题：AI工程日</p>
+                <p class="theme-focus">优先看 Deep 区：论文要点 + 热门项目实现。</p>
+                <p class="theme-trigger">触发句：In the middle of difficulty lies opp...</p>
             </div>
             
             <div class="quick-cards">
                 <article class="quick-card">
                     <h3 class="quick-title">今日一句</h3>
                     
-                        <p class="quick-main">The only way to do great work is to love what you do.</p>
-                        <p class="quick-meta">— Steve Jobs</p>
+                        <p class="quick-main">In the middle of difficulty lies opportunity.</p>
+                        <p class="quick-meta">— Albert Einstein</p>
                     
                 </article>
                 <article class="quick-card">
                     <h3 class="quick-title">今日热仓</h3>
                     
-                        <p class="quick-main">MANMAY01-bug/local-llm-chat-ui</p>
-                        <p class="quick-meta">★ 225</p>
-                        <p class="quick-note">新兴项目，适合早期观察。 语言: CMake</p>
+                        <p class="quick-main">galinabell/world-machine</p>
+                        <p class="quick-meta">★ 189</p>
+                        <p class="quick-note">新兴项目，适合早期观察。 语言: Rust</p>
                     
                 </article>
                 <article class="quick-card">
@@ -217,11 +217,11 @@ html, body {
                     
                     <ol class="quick-plan-list">
                         
-                        <li>词汇: 朗读并复述 abstraction，再口述其含义一次。</li>
+                        <li>词汇: 朗读并复述 concurrency，再口述其含义一次。</li>
                         
-                        <li>趋势: 浏览 MANMAY01-bug/local-llm-chat-ui，记录 1 个可借鉴实现点。</li>
+                        <li>趋势: 浏览 galinabell/world-machine，记录 1 个可借鉴实现点。</li>
                         
-                        <li>深读: 阅读论文《ReSight: Agentic Tracking for Referring Video Object Segmentation》摘要并写 2 句总结。</li>
+                        <li>深读: 阅读论文《Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis》摘要并写 2 句总结。</li>
                         
                     </ol>
                     
@@ -234,11 +234,11 @@ html, body {
             <p class="zone-subtitle">英语词汇和语感训练</p>
             <div class="study-preview">
                 
-                    <p class="study-word">abstraction <span>/æbˈstrækʃn/</span></p>
-                    <p class="study-meaning">n. 抽象；提取</p>
+                    <p class="study-word">concurrency <span>/kənˈkʌrənsi/</span></p>
+                    <p class="study-meaning">n. 并发；并发性</p>
                     
-                    <p class="study-sentence">Abstraction reduces complexity by hiding unnecessary details.</p>
-                    <p class="study-sentence-zh">抽象通过隐藏不必要的细节来降低复杂性。</p>
+                    <p class="study-sentence">Concurrency allows multiple tasks to run in overlapping time periods.</p>
+                    <p class="study-sentence-zh">并发允许多个任务在重叠的时间段内运行。</p>
                     
                     
                     <p class="study-tip">学习建议：先读例句再回看释义，强化语境记忆。</p>
@@ -270,12 +270,12 @@ html, body {
             <p class="zone-subtitle">AI/ML 深度学习输入</p>
             <div class="deep-preview">
                 
-                    <p class="deep-title">ReSight: Agentic Tracking for Referring Video Object Segmentation</p>
-                    <p class="deep-abstract">Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target&#39;s identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&amp;F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&amp;F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.</p>
+                    <p class="deep-title">Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis</p>
+                    <p class="deep-abstract">The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.</p>
                     
-                    <p class="deep-takeaway">要点：Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target&#39;s ident...</p>
+                    <p class="deep-takeaway">要点：The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent...</p>
                     
-                    <p class="deep-meta">预计阅读 2 分钟</p>
+                    <p class="deep-meta">预计阅读 1 分钟</p>
                 
             </div>
             
@@ -284,28 +284,28 @@ html, body {
                 <ul>
                     
                     <li>
-                        <strong>MANMAY01-bug/local-llm-chat-ui</strong> (★ 225)
-                        <p>Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>galinabell/world-machine</strong> (★ 164)
+                        <strong>galinabell/world-machine</strong> (★ 189)
                         <p>World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.</p>
                     </li>
                     
                     <li>
-                        <strong>dmoliveira/scikit-learn-in-rust</strong> (★ 104)
+                        <strong>dmoliveira/scikit-learn-in-rust</strong> (★ 106)
                         <p>Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.</p>
-                    </li>
-                    
-                    <li>
-                        <strong>veristack-id/.github</strong> (★ 38)
-                        <p>Organization profile and community files for Veristack. AI Face and ID Document Check &amp; Synthetic ID Document Generation APIs</p>
                     </li>
                     
                     <li>
                         <strong>pretty021/FaceLookup.online</strong> (★ 32)
                         <p>FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.</p>
+                    </li>
+                    
+                    <li>
+                        <strong>Melitra/melitra-client</strong> (★ 9)
+                        <p>Melitra&#39;s client tools. Multiplayer AI at dev time. Melitra Multi brings in expert judgement before code review.</p>
+                    </li>
+                    
+                    <li>
+                        <strong>SawhneySatvik/opendive</strong> (★ 9)
+                        <p>Your computer agent shouldn&#39;t need an expensive model for every click, keystroke or decision.  OpenDive combines deterministic automation, adaptive model routing and independent action verification to make computer-use agents more efficient and reliable.</p>
                     </li>
                     
                 </ul>
