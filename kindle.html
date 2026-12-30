@@ -177,7 +177,7 @@ html, body {
         <header class="hero">
             <h1 class="hero-title">Kindle Dash</h1>
             <p class="hero-subtitle">离线优先的个人学习主页</p>
-            <p class="hero-meta">构建时间：2026-12-29 04:06:27</p>
+            <p class="hero-meta">构建时间：2026-12-30 02:23:18</p>
             <ul class="index-list">
                 <li><a href="#zone-quick">Quick · 快速输入</a></li>
                 <li><a href="#zone-study">Study · 英语学习</a></li>
@@ -191,24 +191,24 @@ html, body {
             <p class="zone-subtitle">2-5 分钟快速输入</p>
             
             <div class="theme-card">
-                <p class="theme-name">今日主题：英语强化日</p>
-                <p class="theme-focus">优先看 Study 区：词汇、例句和复述练习。</p>
-                <p class="theme-trigger">触发句：不积跬步，无以至千里；不积小流，无以成江海。...</p>
+                <p class="theme-name">今日主题：AI工程日</p>
+                <p class="theme-focus">优先看 Deep 区：论文要点 + 热门项目实现。</p>
+                <p class="theme-trigger">触发句：The only way to do great work is to ...</p>
             </div>
             
             <div class="quick-cards">
                 <article class="quick-card">
                     <h3 class="quick-title">今日一句</h3>
                     
-                        <p class="quick-main">不积跬步，无以至千里；不积小流，无以成江海。</p>
-                        <p class="quick-meta">— 荀子</p>
+                        <p class="quick-main">The only way to do great work is to love what you do.</p>
+                        <p class="quick-meta">— Steve Jobs</p>
                     
                 </article>
                 <article class="quick-card">
                     <h3 class="quick-title">今日热仓</h3>
                     
                         <p class="quick-main">vixhal-baraiya/microgpt-blood</p>
-                        <p class="quick-meta">★ 139</p>
+                        <p class="quick-meta">★ 140</p>
                         <p class="quick-note">新兴项目，适合早期观察。 语言: None</p>
                     
                 </article>
@@ -217,11 +217,11 @@ html, body {
                     
                     <ol class="quick-plan-list">
                         
-                        <li>词汇: 朗读并复述 asynchronous，再口述其含义一次。</li>
+                        <li>词汇: 朗读并复述 algorithm，再口述其含义一次。</li>
                         
                         <li>趋势: 浏览 vixhal-baraiya/microgpt-blood，记录 1 个可借鉴实现点。</li>
                         
-                        <li>深读: 阅读论文《Shape-Morphing Mechanisms with Freeform Plates》摘要并写 2 句总结。</li>
+                        <li>深读: 阅读论文《Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates》摘要并写 2 句总结。</li>
                         
                     </ol>
                     
@@ -234,11 +234,11 @@ html, body {
             <p class="zone-subtitle">英语词汇和语感训练</p>
             <div class="study-preview">
                 
-                    <p class="study-word">asynchronous <span>/eɪˈsɪŋkrənəs/</span></p>
-                    <p class="study-meaning">adj. 异步的</p>
+                    <p class="study-word">algorithm <span>/ˈælɡəˌrɪðəm/</span></p>
+                    <p class="study-meaning">n. 算法；运算法则</p>
                     
-                    <p class="study-sentence">Asynchronous programming allows the program to continue executing while waiting for I/O.</p>
-                    <p class="study-sentence-zh">异步编程允许程序在等待 I/O 时继续执行。</p>
+                    <p class="study-sentence">The sorting algorithm runs in O(n log n) time complexity.</p>
+                    <p class="study-sentence-zh">该排序算法的时间复杂度为 O(n log n)。</p>
                     
                     
                     <p class="study-tip">学习建议：先读例句再回看释义，强化语境记忆。</p>
@@ -270,10 +270,10 @@ html, body {
             <p class="zone-subtitle">AI/ML 深度学习输入</p>
             <div class="deep-preview">
                 
-                    <p class="deep-title">Shape-Morphing Mechanisms with Freeform Plates</p>
-                    <p class="deep-abstract">Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the range of shapes that such mechanisms can generate. To address this limitation, we propose modeling each link as a freeform plate and using the silhouette of stacked plates to represent complex 2D shapes. We call this new class of mechanisms shape-morphing mechanisms with freeform plates, or simply plate morphers. To generate complex 2D shapes using plate morphers, we first model their topology, geometry, and kinematics. We then present an optimization-based approach to designing plate morphers, assuming compatible target shapes are given. Lastly, we enable our approach to designing plate morphers from text prompt by generating compatible target shapes from text using a vision-language model. We demonstrate the effectiveness of our technique by designing plate morphers that generate a variety of 2D shapes, validating their physical feasibility with 3D-printed prototypes, and presenting three applications of these mechanisms.</p>
+                    <p class="deep-title">Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates</p>
+                    <p class="deep-abstract">Training Transformers with higher learning rates can shorten training and improve the final loss, but it often triggers loss spikes and divergence. We propose X0R, a simple modification that, at the input of every block, adds the token embedding rescaled to the norm of the residual stream through a learned per-layer gate, without changing the residual stream itself. We apply X0R on top of value residual learning (ResFormer) and evaluate it in decoder-only language models with 102M to 760M parameters trained on FineWeb-Edu. Across learning-rate sweeps in four width/depth configurations, X0R moves the optimal learning rate 1.7-4$\times$ higher and keeps training stable where the baseline degrades: 10 of 33 baseline runs show gradient-norm spikes, against 2 of 38 runs with X0R. In the unstable baseline runs, the norm of the residual stream grows by more than an order of magnitude in the middle layers, which does not happen with X0R. When the baseline&#39;s learning rate is limited by instability, the wider stable range turns into large gains, reaching $-0.29$ nats in a 48-layer narrow model (3 of 3 seeds). When the baseline already trains smoothly at its own optimum, the best losses of both models tie. These results position X0R as a stabilizer of the optimization rather than a universal capacity gain, at a throughput cost of 1-5%.</p>
                     
-                    <p class="deep-takeaway">要点：Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphin...</p>
+                    <p class="deep-takeaway">要点：Training Transformers with higher learning rates can shorten training and improve the final loss, but it often triggers loss spikes and divergence. We propose X...</p>
                     
                     <p class="deep-meta">预计阅读 1 分钟</p>
                 
@@ -284,28 +284,28 @@ html, body {
                 <ul>
                     
                     <li>
-                        <strong>vixhal-baraiya/microgpt-blood</strong> (★ 139)
+                        <strong>vixhal-baraiya/microgpt-blood</strong> (★ 140)
                         <p>The most atomic way to train and inference a GPT in pure, dependency-free Blood</p>
                     </li>
                     
                     <li>
-                        <strong>moysesinsan23/clickup-full-bajaren</strong> (★ 132)
+                        <strong>moysesinsan23/clickup-full-bajaren</strong> (★ 133)
                         <p>Connect AI assistants to ClickUp and call API operations through a local MCP server.</p>
                     </li>
                     
                     <li>
-                        <strong>Tech-Side-Quest/phantom</strong> (★ 26)
-                        <p>Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.</p>
+                        <strong>qwestive-dev/Memesis</strong> (★ 11)
+                        <p>A robot trying to be funny.</p>
                     </li>
                     
                     <li>
-                        <strong>Kzggzk/sleep-is-all-you-need</strong> (★ 8)
-                        <p>Sleep Is All You Need 睡一觉就够了 — KZG 的大睡理论全书开源：AI 时代的睡眠经济学、想象力主权与生物资本重估。Full open-source book by KZG.</p>
+                        <strong>Seizmann/niuna</strong> (★ 5)
+                        <p>An AI code-review bot for GitHub pull requests.</p>
                     </li>
                     
                     <li>
-                        <strong>openpol-world/openpol</strong> (★ 7)
-                        <p>The digital police that belongs to everyone. We are building the world&#39;s greatest AI to fight crime and protect people, in the real world and online. Enter the site ↓</p>
+                        <strong>gabrielmsantos/GameEducationAI</strong> (★ 5)
+                        <p>Extensible Unity and ASP.NET Core framework for adaptive educational games</p>
                     </li>
                     
                 </ul>
